@@ -1,0 +1,36 @@
+# Core GUI
+customtkinter>=5.2.0
+
+# Image conversion
+Pillow>=10.0.0
+
+# Document conversion
+pypandoc>=1.12
+python-docx>=0.8.11
+fpdf2>=2.7.0
+markdown>=3.5
+
+# Audio conversion (requires FFmpeg installed)
+pydub>=0.25.1
+
+# Video conversion (requires FFmpeg installed)
+ffmpeg-python>=0.2.0
+
+# Data/spreadsheet conversion
+pandas>=2.0.0
+openpyxl>=3.1.0
+pyyaml>=6.0
+toml>=0.10.2
+
+# Archive conversion
+py7zr>=0.20.0
+
+# Font conversion
+fonttools>=4.40.0
+brotli>=1.0.0
+
+# Ebook conversion
+ebooklib>=0.18
+
+# 3D model conversion
+trimesh>=4.0.0
